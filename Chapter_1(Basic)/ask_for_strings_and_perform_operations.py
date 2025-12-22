@@ -1,0 +1,11 @@
+fname = input("Enter your first name: ")
+lname = input("Enter your name: ")
+full_name = fname +" "+ lname
+print(full_name)
+print(full_name.upper())
+print(full_name.lower())
+print(full_name.isspace())
+print(full_name.capitalize())
+print(full_name[0:5])
+print(full_name[6:13])
+print(full_name[5].isspace())
